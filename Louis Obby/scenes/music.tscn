@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://4kg150o2entl"]
+
+[ext_resource type="AudioStream" uid="uid://dftagi27wgudv" path="res://assets/music/Party_Tunes_-_Brainrot_Rap_muznc.net_(mp3.pm).wav" id="1_05ggv"]
+
+[node name="Music" type="AudioStreamPlayer" unique_id=738690230]
+stream = ExtResource("1_05ggv")
+autoplay = true
+bus = &"Music"

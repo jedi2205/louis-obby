@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dtrbka1ef726o"]
+
+[ext_resource type="Script" uid="uid://bxbfhc03gjji8" path="res://scripts/killzone.gd" id="1_bq345"]
+[ext_resource type="AudioStream" uid="uid://bh8h8s2db3rcn" path="res://assets/sounds/death.wav" id="2_kl8fp"]
+
+[node name="Killzone" type="Area2D" unique_id=949590969]
+collision_mask = 2
+script = ExtResource("1_bq345")
+
+[node name="Timer" type="Timer" parent="." unique_id=751668836]
+wait_time = 0.6
+one_shot = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1607992825]
+stream = ExtResource("2_kl8fp")
+volume_db = 10.438
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

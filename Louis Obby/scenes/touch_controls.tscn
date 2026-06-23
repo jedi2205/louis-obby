@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cwjvtodg7jmxh"]
+
+[ext_resource type="Texture2D" uid="uid://tenn7kex070q" path="res://assets/sprites/dpad_element_east.png" id="1_6e4pk"]
+[ext_resource type="Texture2D" uid="uid://bly2ag1dh3npy" path="res://assets/sprites/dpad_element_west.png" id="2_notdv"]
+[ext_resource type="Texture2D" uid="uid://ghlscue0v8dy" path="res://assets/sprites/dpad_element_south.png" id="3_c1tq5"]
+
+[node name="Touch Controls" type="CanvasLayer" unique_id=1462556269]
+
+[node name="Control2" type="Control" parent="." unique_id=490086507]
+layout_mode = 3
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="Jump" type="TouchScreenButton" parent="Control2" unique_id=870817035]
+position = Vector2(-155.99997, -151.99997)
+scale = Vector2(2.3437495, 2.3437495)
+texture_normal = ExtResource("3_c1tq5")
+action = "jump"
+
+[node name="Control" type="Control" parent="." unique_id=1329733141]
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 40.0
+grow_vertical = 0
+
+[node name="Left" type="TouchScreenButton" parent="Control" unique_id=1951781825]
+position = Vector2(32, -97)
+scale = Vector2(1.625, 1.625)
+texture_normal = ExtResource("1_6e4pk")
+action = "move_left"
+
+[node name="Right" type="TouchScreenButton" parent="Control" unique_id=1153595663]
+position = Vector2(194, -99)
+scale = Vector2(1.65625, 1.65625)
+texture_normal = ExtResource("2_notdv")
+action = "move_right"
