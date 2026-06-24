@@ -477,3 +477,4 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Touch Controls" parent="Control" unique_id=1462556269 instance=ExtResource("12_dinhu")]
+visible = false
